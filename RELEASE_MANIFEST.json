@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_dcpose_model.pth",
+      "run": "pp_dcpose",
+      "sha256": "a6b6754058ea77115273975f5316db5d1a4b303846f59b91b7f38bffe5cf5bef",
+      "mb": 10.3
+    }
+  ]
+}
