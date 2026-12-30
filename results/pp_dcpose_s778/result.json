@@ -1,0 +1,31 @@
+{
+  "model": "pp_dcpose_s778",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "PCK_0.1",
+  "value": 0.9983474016189575,
+  "baseline": 0.609299898147583,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8093
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 22:42:32",
+  "extra": {
+    "params": 2555303,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 778,
+    "bs": 24,
+    "simple_reference": 0.609299898147583,
+    "train_min": 5.4,
+    "peak_vram_gb": 0.75,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.9127045365422963,
+  "last10_loss": 0.05468164306133985,
+  "steps": 12000,
+  "gpu_h": 0.091,
+  "end": "2026-12-30 22:47:59"
+}
