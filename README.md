@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| DCPose | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.998 | 5 / 5 |
+| DCPose | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.998 | 8 / 8 |
 
 ## Method
 
@@ -31,8 +31,11 @@ Value: PCK@0.1 (joint within 10 % of the figure height).
 | 779 | `pp_dcpose_s779` | 0.999 | 0.611 | 0.811 | 2.031 -> 0.051 | pass |
 | 780 | `pp_dcpose_s780` | 0.999 | 0.610 | 0.810 | 1.991 -> 0.052 | pass |
 | 781 | `pp_dcpose_s781` | 0.999 | 0.610 | 0.810 | 1.834 -> 0.048 | pass |
+| 782 | `pp_dcpose_s782` | 0.997 | 0.612 | 0.812 | 1.628 -> 0.047 | pass |
+| 783 | `pp_dcpose_s783` | 0.999 | 0.611 | 0.811 | 1.925 -> 0.047 | pass |
+| 784 | `pp_dcpose_s784` | 0.999 | 0.611 | 0.811 | 1.966 -> 0.056 | pass |
 
-All 5 finished seeds: mean 0.999, range 0.998 - 0.999 (failed runs included).
+All 8 finished seeds: mean 0.999, range 0.997 - 0.999 (failed runs included).
 
 ![training loss](curve.png)
 
